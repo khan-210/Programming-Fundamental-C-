@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include<math.h>
+int main()
+{
+  int a;
+  printf("enter a number :");
+  scanf("%d",&a);
+  int root = sqrt(a);
+  printf("The square root is %d",root);
+  int c;
+  printf("enter a number:");
+  scanf("%d",&c);
+  int d = pow(2,4);
+  printf("the square is %d",d);
+  
+  return 0;
+}
